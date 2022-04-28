@@ -9,3 +9,9 @@ El proyecto se ha gestionado con Projects de github, si bien no es el mejor gest
 El prototipo del diseño se ha creado en Figma. Puede ser visitado utilizando el siguiente enlace:
 * https://www.figma.com/file/50D0MUHYTfZov4pfg4UX40/Prototipo_Portfolio?node-id=0%3A1
 ![Prototipo_Portfolio](https://user-images.githubusercontent.com/94870800/163650888-4ce2106f-66e2-445b-8153-9a072cb45004.png)
+
+
+## Diagrama Clases
+El diagrama fue creado con Dia, contiene todas las clases utilizadas y sus relaciones
+![diagrama_clases_portfolio](https://user-images.githubusercontent.com/94870800/165669786-3eb1218d-43ca-4df3-8f15-f4d7426247bc.png)
+
