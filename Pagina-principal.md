@@ -13,5 +13,5 @@ El prototipo del diseño se ha creado en Figma. Puede ser visitado utilizando el
 
 ## Diagrama Clases
 El diagrama fue creado con Dia, contiene todas las clases utilizadas y sus relaciones
-![diagrama_clases_portfolio](https://user-images.githubusercontent.com/94870800/165669786-3eb1218d-43ca-4df3-8f15-f4d7426247bc.png)
+![diagrama_clases_portfolio](https://user-images.githubusercontent.com/94870800/165795163-5c650f7c-0680-4cf1-b8fa-a33d9fb433a4.png)
 
