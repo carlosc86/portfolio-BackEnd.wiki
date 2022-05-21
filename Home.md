@@ -17,6 +17,7 @@ El diagrama fue creado con Dia, contiene todas las clases de entidad utilizadas 
 
 ## Tecnologías utilizadas en el backend
 Para el backend se utilizó Srping como framework, que incluye a JAVA como lenguaje de programacion y componentes como Spring JPA, Spring Web. Se utilizó lombok para la generación de codigo e Hibernate (ambos incluidos con Springboot). También se incluyó Spring Security para el manejo de la seguridad en el servidor y la librería Auth0 para manejar Jason Web Tokens (JWT). Para el manejo de la base de datos se utilizo MySQL con herramientas como workbench y phpmyadmin. 
+
 El servicio se alojó en la plataforma Heroku y para la base de datos se utilizó Clever-Cloud.
 
 ## Caracteristicas del backend
