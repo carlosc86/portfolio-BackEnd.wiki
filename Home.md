@@ -14,7 +14,12 @@ Como fue gestionado el tiempo, tanto para el frontend como para el backend, pued
 El diagrama fue creado con Dia, contiene todas las clases de entidad utilizadas y sus relaciones
 ![diagrama_clases_portfolio](https://user-images.githubusercontent.com/94870800/165795163-5c650f7c-0680-4cf1-b8fa-a33d9fb433a4.png)
 
-## Diargrama de Entidad Relación (DER)
-Este diagrama fue creado con drawio, contiene las entidades, sus atributos y relaciones que se usarán en el modelado de la base de datos.
+## Tecnologías utilizadas en el backend
+Para el backend se utilizó Srping como framework, que incluye a JAVA como lenguaje de programacion y componentes como Spring JPA, Spring Web. Se utilizó lombok para la generación de codigo e Hibernate (ambos incluidos con Springboot). También se incluyó Spring Security para el manejo de la seguridad en el servidor y la librería Auth0 para manejar Jason Web Tokens (JWT). Para el manejo de la base de datos se utilizo MySQL con herramientas como workbench y phpmyadmin. 
+El servicio se alojó en la plataforma Heroku y para la base de datos se utilizó Clever-Cloud.
 
+## Caracteristicas del backend
 
+## Documentacion de la API
+Para la documentacion de API se utilizó Postman, para consultar la documentación puede visitar el siguiente enlace:
+https://documenter.getpostman.com/view/21064623/Uyxoi4MM
