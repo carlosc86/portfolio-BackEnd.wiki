@@ -11,8 +11,9 @@ El proyecto se ha gestionado con Projects de github, si bien no es el mejor gest
 Como fue gestionado el tiempo, tanto para el frontend como para el backend, puede verse en el siguiente enlace https://github.com/users/carlosc86/projects/4
 
 ## Diagrama Clases
-El diagrama fue creado con Dia, contiene todas las clases de entidad utilizadas y sus relaciones
-![diagrama_clases_portfolio](https://user-images.githubusercontent.com/94870800/165795163-5c650f7c-0680-4cf1-b8fa-a33d9fb433a4.png)
+El diagrama fue creado con Dia, contiene todas las clases de entidad utilizadas y sus relaciones.
+![diagrama_clases_portfolio](https://user-images.githubusercontent.com/94870800/169668208-0e474ca2-b959-4703-9b4d-36e4fb67de69.png)
+
 
 ## Tecnologías utilizadas en el backend
 Para el backend se utilizó Srping como framework, que incluye a JAVA como lenguaje de programacion y componentes como Spring JPA, Spring Web. Se utilizó lombok para la generación de codigo e Hibernate (ambos incluidos con Springboot). También se incluyó Spring Security para el manejo de la seguridad en el servidor y la librería Auth0 para manejar Jason Web Tokens (JWT). Para el manejo de la base de datos se utilizo MySQL con herramientas como workbench y phpmyadmin. 
