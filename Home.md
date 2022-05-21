@@ -19,6 +19,10 @@ Para el backend se utilizó Srping como framework, que incluye a JAVA como lengu
 El servicio se alojó en la plataforma Heroku y para la base de datos se utilizó Clever-Cloud.
 
 ## Caracteristicas del backend
+Los endpoints permiten realizar las operaciones CRUD sobre cada elemento del portfolio (estudios, habilidades, experiencias laborales, proyectos, medios de contacto, secciones) así como también autenticar al usuario y modificarlo.
+La mayoria de los endpoints son accesibles solo con token de seguridad (jwt).
+Los datos son validados al cargarse o modificarse nuevamente en el backend.
+El token de seguridad expira al cabo de una hora.
 
 ## Documentacion de la API
 Para la documentacion de API se utilizó Postman, para consultar la documentación puede visitar el siguiente enlace:
