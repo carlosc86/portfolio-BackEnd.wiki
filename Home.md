@@ -28,8 +28,7 @@ El servicio se alojó en la plataforma Heroku y para la base de datos se utiliz�
 
 ## Documentacion de la Base de datos.
 Si bien dentro del repositorio se encuentran el diagrama DER y el modelo logico de la base de datos, se adjunta una imagen del modelo logico de la base de datos realizado con el software workbench de MySQL
-[Modelo_Logico.pdf](https://github.com/carlosc86/portfolio-BackEnd/files/8775467/Modelo_Logico.pdf)
-
+![modelo_logico](https://user-images.githubusercontent.com/94870800/170394824-43821601-115c-42c5-9877-e06cf2ab89aa.png)
 
 ## Documentacion de la API
 Para la documentacion de API se utilizó Postman, para consultar la documentación puede visitar el siguiente enlace:
