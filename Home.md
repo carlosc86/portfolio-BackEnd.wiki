@@ -26,6 +26,11 @@ El servicio se alojó en la plataforma Heroku y para la base de datos se utiliz�
 * Los datos son validados al cargarse o modificarse nuevamente en el backend.
 * El token de seguridad expira al cabo de una hora.
 
+## Documentacion de la Base de datos.
+Si bien dentro del repositorio se encuentran el diagrama DER y el modelo logico de la base de datos, se adjunta una imagen del modelo logico de la base de datos realizado con el software workbench de MySQL
+[Modelo_Logico.pdf](https://github.com/carlosc86/portfolio-BackEnd/files/8775467/Modelo_Logico.pdf)
+
+
 ## Documentacion de la API
 Para la documentacion de API se utilizó Postman, para consultar la documentación puede visitar el siguiente enlace:
 https://documenter.getpostman.com/view/21064623/Uyxoi4MM
